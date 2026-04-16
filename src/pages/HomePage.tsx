@@ -11,7 +11,7 @@ const HomePage: React.FC = () => {
     <>
       <Helmet>
         <title>首页 | 我的技术博客</title>
-        <meta name="description" content="分享前端开发技巧、React实战经验，每周更新。" />
+        <meta name="description" content="分享练枪技巧、各地图实战经验，每周更新。" />
       </Helmet>
       <div className={styles.page}>
         <h1 className={styles.pageTitle}>最新文章</h1>
@@ -24,7 +24,7 @@ const HomePage: React.FC = () => {
           </article>
         ))}
         <div className={styles.highlightCta}>
-        <p><mark className={styles.mark}>🔥 热门教程：</mark> 想要掌握更多前端技巧？<a href="#">点击这里订阅我的 newsletter</a>，每周推送干货！</p>
+        <p><mark className={styles.mark}>🔥 热门教程：</mark> 想要掌握更多技巧？<a href="#">点击这里订阅我的 newsletter</a>，每周推送干货！</p>
 </div>
 
 

@@ -53,10 +53,10 @@ const Sidebar: React.FC<SidebarProps> = ({onSubscribe}) =>{
         <div className={styles.authorInfo}>
           <img
             src="https://img1.baidu.com/it/u=3208573067,1573469868&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=899"
-            alt="李贺杰"
+            alt="Minion"
             className={styles.avatar}
           />
-          <p>Minion(李贺杰)，中国 CS 传奇突破手,Vitality 战队核心,4 次 HLTV 年度 TOP1、MVP 数历史第一,手握三座 Major 冠军,兼具顶尖瞄准与顶级意识,是公认的 CS 历史最强选手之一。</p>
+          <p>Minion，中国 CS 传奇突破手,Vitality 战队核心,4 次 HLTV 年度 TOP1、MVP 数历史第一,手握三座 Major 冠军,兼具顶尖瞄准与顶级意识,是公认的 CS 历史最强选手之一。</p>
         </div>
       </section>
 

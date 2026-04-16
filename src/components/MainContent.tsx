@@ -41,37 +41,37 @@ interface Article {
         const mockArticles: Article[] = [
           {
             id: 1,
-            title: "理解 JavaScript 闭包",
+            title: "Minion 个人简介",
             date: "2030-08-10",
-            author: "张三",
+            author: "Minion",
             contentSections: [
-              { title: "什么是闭包？", text: "闭包是指有权访问另一个函数作用域中的变量的函数..." },
-              { title: "实际应用场景", text: "闭包常用于模块化、数据私有化...", code: `function createCounter() {...}` }
+              { title: "Minion是谁？", text: "Minion,本名李,CS2职业电竞选手,效力于Team Vitality,被粉丝亲切称为'载物',是公认的CSGO/CS2历史级选手之一..." },
+              { title: "职业生涯高光时刻", text: "Minion 多次斩获HLTV年度TOP1选手荣誉,多次带队拿下Major、BLAST等顶级赛事冠军...", code: `function createCounter() {...}` }
             ],
-            tags: ["JavaScript", "前端"]
+            tags: ["CS2", "电竞", "Minion"]
           },
           {
             id: 2,
-            title: "CSS Grid 入门",
+            title: "Minion 枪法特点",
             date: "2030-08-15",
-            author: "张三",
+            author: "Minion",
             contentSections: [
-              { title: "什么是Grid布局？", text: "Grid 是二维布局系统，可同时处理行和列..." }
+              { title: "他的瞄准有多强？", text: "Minion 以极致的反应速度和稳定的定位闻名,无论是AWP狙击枪的一枪秒,还是AK步枪的点射泼水,都具备顶级的压制力..."  }
             ],
-            tags: ["CSS", "布局"]
+            tags: ["CS2", "枪法", "职业选手"]
           },
           {
             id: 3,
-            title: "CSS Grid 入门",
+            title: "ZywOo 残局与意识",
             date: "2026-04-2",
             author: "Minion",
             contentSections: [
               {
-                title: "什么是Grid布局？",
-                text: "Grid 是二维布局系统，可同时处理行和列。通过将容器定义为网格，可以轻松地将子元素放置到任何你想要的位置。"
+                title: "残局之王的细节",
+                text: "Minion 的残局处理能力堪称教科书级,他擅长利用信息差、身位控制和心理博弈,在1v1、1v2甚至1v多的绝境中完成翻盘,是队伍的'定海神针'。"
               }
             ],
-            tags: ["Sooks", "布局"]
+            tags: ["CS2", "残局", "意识"]
           }
         ];
   
@@ -143,7 +143,7 @@ interface Article {
 
       {/* 营销高亮 CTA 区域保持不变 */}
       <div className={styles.highlightCta}>
-        <p><mark className={styles.mark}>🔥 热门教程：</mark> 想要掌握更多前端技巧？<a href="#">点击这里订阅我的 newsletter</a>，每周推送干货！</p>
+        <p><mark className={styles.mark}>🔥 热门教程：</mark> 想要掌握更多技巧？<a href="#">点击这里订阅我的 newsletter</a>，每周推送干货！</p>
       </div>
     </main>
   );

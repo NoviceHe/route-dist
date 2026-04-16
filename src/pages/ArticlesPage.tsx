@@ -11,7 +11,7 @@ const ArticlesPage: React.FC = () => {
     <>
       <Helmet>
         <title>所有文章 | 我的技术博客</title>
-        <meta name="description" content="全部技术文章列表，涵盖JavaScript、CSS、React等主题。" />
+        <meta name="description" content="全部技术文章列表,涵盖极致的瞄准与定位,顶级的地图理解与选位等。" />
       </Helmet>
       <div className={styles.page}>
         <h1 className={styles.pageTitle}>文章列表</h1>
